@@ -162,7 +162,7 @@ class SajanaHasanga:
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sajana_Hasanga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sajana-hasanga)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Hasanga_|_Hyper_AI-00d4ff?style=for-the-badge&logo=vercel&logoColor=black)](https://hasanga910.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Hasanga_|_Hyper_AI-00d4ff?style=for-the-badge&logo=vercel&logoColor=black)](https://hasanga.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Hasanga910-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hasanga910)
 [![Email](https://img.shields.io/badge/Email-hasangashn910@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hasangashn910@gmail.com)
 
